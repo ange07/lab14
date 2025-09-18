@@ -1,0 +1,41 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Burger Town</title>
+</head>
+<body>
+    <h1>¡Bienvenidos a Burger Town!</h1>
+    
+    <button onclick="mostrarAlerta()">¡VEN A BURGER TOWN!</button>
+    <br>
+    <br>
+
+    <button onclick="mensajeSecreto()">¡BURGER TOWN!</button>
+    <br>
+    <br>
+    
+    <h2 id="title-image">¡Una imagen de una HAMBURGUESA!</h2>
+    <img src="burger-image.png" alt="Deliciosa hamburguesa de carne de res" style="border: 2px solid #ff6b35;">
+    <br><br>
+    
+    <button onclick="cambiarColor()">¡¡¡ARROZ!!!</button>
+
+    <script>
+        function mostrarAlerta() {
+            alert("ES HORA DE UNA HAMBURGUESA");
+        }
+
+        function mensajeSecreto() {
+            console.log("Alguien hizo clic en BURGER TOWN!");
+        }
+        
+        function cambiarColor() {
+            document.getElementById('title-image').style.color = 'red';
+        }
+    </script>
+
+</body>
+</html>
